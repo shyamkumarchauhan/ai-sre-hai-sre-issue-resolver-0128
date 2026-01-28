@@ -1,0 +1,43 @@
+﻿[?25l|
+[?25hFILE README.md
+```
+# AI-SRE Issue Resolver
+## Overview
+The AI-SRE Issue Resolver is a script designed to automatically detect and resolve common server issues, minimizing downtime and improving system reliability. This SRE script ensures that server issues are promptly identified and addressed without human intervention.
+## Problem Statement
+Server issues can lead to significant downtime and affect business operations. Manual detection and resolution are time-consuming and prone to error. Automating this process enhances efficiency and reduces the impact of potential issues.
+## Key Features
+- **Automated Issue Detection**: Monitors servers for common issues such as high CPU usage, memory leaks, and disk space shortages.
+- **Automated Resolution**: Takes predefined actions to resolve detected issues.
+- **Logging and Alerting**: Logs all actions and sends alerts for critical issues.
+## Requirements
+- Python 3.8 or higher
+- Pip3
+## Setup
+1. **Clone the Repository**
+   ```bash
+   git clone https://github.com/yourusername/ai-sre-issue-resolver.git
+   ```
+2. **Navigate to the Project Directory**
+   ```bash
+   cd ai-sre-issue-resolver
+   ```
+3. **Install Required Python Packages**
+   ```bash
+   pip3 install -r requirements.txt
+   ```
+## Usage
+- **Run the Script**
+  ```bash
+  python3 issue_resolver.py
+  ```
+## Contribution
+Contributions are welcome! Please fork the repository and submit a pull request.
+## License
+This project is licensed under the MIT License. See the LICENSE file for more details.
+```
+```
+psutil
+logging
+smtplib
+```
